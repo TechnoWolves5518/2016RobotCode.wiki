@@ -21,3 +21,11 @@ This subsystem consists of a snowblower motor connected to a Victor. The purpose
 #### (unused) ####
 
 The intent of the Sensor subsystem was to use it to analyze values collected from ultrasonic (proximity) sensors and a gyroscope and behave the robot accordingly both for autonomous and teleop mode. An additional light signal was planned to be added to signify if the robot was in the “goldilocks position” to shoot into the goal. This subsystem had no commands.
+
+# Shooter #
+
+The *Shooter* subsystem handles the mechanism responsible for launching boulders (ball game pieces) at the high goal of the opposing alliance’s castle. This mechanism is composed of two Mini CIM motors which rotate the flywheels at high velocities in order to generate enough force to shoot the boulders at the desired location. The RT (right trigger) of the Xbox 360 controller is used to shoot at respective speeds. There are two commands associated with this subsystem: *Shoot* (default) and *ShootAuto* (unused).
+
+# VisionTrack #
+
+This subsystem is responsible for calling a script on the roboRIO which executes mjpg-streamer. This program allows the camera(s) plugged into the USB port(s) of the roboRIO to be streamed to the Driver Station Laptop. The *StreamCam* command is the only command of this subsystem and is scheduled by default.
